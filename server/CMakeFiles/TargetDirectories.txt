@@ -1,0 +1,5 @@
+/home/user1/workspace/server/CMakeFiles/oopsac.dir
+/home/user1/workspace/server/CMakeFiles/tcpclient.dir
+/home/user1/workspace/server/CMakeFiles/tcpepoll.dir
+/home/user1/workspace/server/CMakeFiles/edit_cache.dir
+/home/user1/workspace/server/CMakeFiles/rebuild_cache.dir

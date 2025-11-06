@@ -1,0 +1,6 @@
+/home/user1/workspace/reactor8/CMakeFiles/distclean.dir
+/home/user1/workspace/reactor8/CMakeFiles/oopsac.dir
+/home/user1/workspace/reactor8/CMakeFiles/tcpepoll.dir
+/home/user1/workspace/reactor8/CMakeFiles/tcpclient.dir
+/home/user1/workspace/reactor8/CMakeFiles/edit_cache.dir
+/home/user1/workspace/reactor8/CMakeFiles/rebuild_cache.dir
